@@ -1,1 +1,64 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin review — NatureVista</title><link rel="stylesheet" href="../assets/css/style.css"></head><body><header class="site-header"><a class="brand" href="../index.html"><span class="brand-mark">N</span>NatureVista Admin</a><a href="../index.html">View site</a></header><main class="form-wrap"><div class="panel"><span class="eyebrow green">CONTENT MODERATION</span><h2>Pending submissions</h2><p class="footer-note">Only an account assigned the admin role in Supabase can use this page.</p><div id="message" hidden></div><div id="pendingList">Loading…</div></div></main><script type="module" src="../assets/js/admin.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore nature photography, wildlife videos, forests, oceans and stories from around the world.">
+  <meta name="theme-color" content="#173d2b">
+  <title>NatureVista — Discover the Wild</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Nature<span class="brand-light">Vista</span></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="mainNav">
+    <a class="active" href="index.html">Home</a><a href="photos.html">Photos</a><a href="videos.html">Videos</a>
+    <a href="articles.html">Articles</a><a href="about.html">About</a>
+    <a class="nav-submit" href="submit.html">Share your nature +</a>
+    <a id="authNav" href="login.html">Sign in</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">A WORLD WORTH PROTECTING</span>
+    <h1>Discover the<br><em>beauty of wild.</em></h1>
+    <p>Explore remarkable places, wildlife and stories shared by nature lovers around the world.</p>
+    <div class="hero-actions"><a class="btn btn-light" href="#discover">Explore nature <span>↗</span></a><a class="text-link" href="submit.html">Share your discovery →</a></div>
+  </div>
+  <div class="hero-note"><span class="pulse"></span> Stories from our living planet</div>
+</section>
+
+<section class="intro section" id="discover">
+  <div><span class="eyebrow green">EXPLORE THE PLANET</span><h2>Nature has a story.<br><em>Come closer.</em></h2></div>
+  <p class="intro-copy">From quiet forests to vast oceans, discover the moments that remind us why our natural world matters.</p>
+</section>
+
+<section class="category-grid section">
+  <a class="category-card forest" href="photos.html"><span>01 / LAND</span><strong>Forests &<br>landscapes</strong><b>Explore ↗</b></a>
+  <a class="category-card wildlife" href="photos.html"><span>02 / LIFE</span><strong>Wildlife &<br>birds</strong><b>Explore ↗</b></a>
+  <a class="category-card ocean" href="photos.html"><span>03 / WATER</span><strong>Oceans &<br>waterfalls</strong><b>Explore ↗</b></a>
+</section>
+
+<section class="section content-section">
+  <div class="section-heading"><div><span class="eyebrow green">COMMUNITY COLLECTION</span><h2>Moments in the wild</h2></div><a class="text-link dark" href="photos.html">View all photos →</a></div>
+  <div id="homePhotos" class="media-grid"><div class="loading">Loading community photos…</div></div>
+</section>
+
+<section class="quote-band"><p>“In every walk with nature, one receives far more than he seeks.”</p><span>— JOHN MUIR</span></section>
+
+<section class="section content-section">
+  <div class="section-heading"><div><span class="eyebrow green">FIELD NOTES</span><h2>Stories worth sharing</h2></div><a class="text-link dark" href="articles.html">Read all stories →</a></div>
+  <div id="homeArticles" class="article-grid"><div class="loading">Loading articles…</div></div>
+</section>
+<section class="join-band"><div><span class="eyebrow">YOUR VIEW OF THE WORLD</span><h2>Every perspective<br>brings us closer.</h2></div><a class="btn btn-light" href="submit.html">Share your discovery ↗</a></section>
+</main>
+
+<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">N</span><span>Nature<span class="brand-light">Vista</span></span></a><p>Celebrating the beauty and diversity of our natural world.</p><div class="footer-links"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div><small>© <span id="year"></span> NatureVista. Made for nature.</small></footer>
+<script type="module" src="assets/js/app.js"></script>
+</body></html>
